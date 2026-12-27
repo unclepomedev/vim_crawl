@@ -1,4 +1,4 @@
 [toolchain]
-channel = "1.100" # check: Dockerfile
+channel = "1.101" # check: Dockerfile
 components = ["rustfmt", "clippy"]
 targets = ["wasm32-unknown-unknown"]
